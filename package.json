@@ -1,0 +1,17 @@
+{
+  "name": "tienda-pa4",
+  "version": "1.0.0",
+  "description": "PA4 - CRUD TiendaExpress Peru con optimizacion de consultas (Node.js + Express + Sequelize + SQL Server)",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "sql": "set LOG_SQL=true&& node src/app.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "sequelize": "^6.37.5",
+    "tedious": "^18.6.1"
+  }
+}
